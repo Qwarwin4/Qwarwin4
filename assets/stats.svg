@@ -43,14 +43,14 @@
 </g>
 <line x1="28" y1="330" x2="772" y2="330" class="divider"/>
 <text x="28" y="364" class="section-title">Most Used Languages</text>
-<g clip-path="url(#bar-clip)"><rect x="28.00" y="408" width="339.06" height="12" fill="#b07219"/>
-    <rect x="367.06" y="408" width="216.15" height="12" fill="#3572A5"/>
-    <rect x="583.21" y="408" width="66.82" height="12" fill="#555555"/>
-    <rect x="650.03" y="408" width="49.35" height="12" fill="#00ADD8"/>
-    <rect x="699.39" y="408" width="41.00" height="12" fill="#f34b7d"/>
-    <rect x="740.39" y="408" width="18.45" height="12" fill="#89e051"/>
-    <rect x="758.84" y="408" width="3.78" height="12" fill="#000080"/>
-    <rect x="762.62" y="408" width="3.49" height="12" fill="#f1e05a"/>
+<g clip-path="url(#bar-clip)"><rect x="28.00" y="408" width="339.04" height="12" fill="#b07219"/>
+    <rect x="367.04" y="408" width="216.14" height="12" fill="#3572A5"/>
+    <rect x="583.17" y="408" width="66.82" height="12" fill="#555555"/>
+    <rect x="649.99" y="408" width="49.35" height="12" fill="#00ADD8"/>
+    <rect x="699.34" y="408" width="41.00" height="12" fill="#f34b7d"/>
+    <rect x="740.34" y="408" width="18.45" height="12" fill="#89e051"/>
+    <rect x="758.79" y="408" width="3.78" height="12" fill="#000080"/>
+    <rect x="762.57" y="408" width="3.54" height="12" fill="#f1e05a"/>
     <rect x="766.11" y="408" width="3.45" height="12" fill="#44a51c"/>
     <rect x="769.56" y="408" width="1.19" height="12" fill="#663399"/>
     <rect x="770.75" y="408" width="1.00" height="12" fill="#C1F12E"/>
