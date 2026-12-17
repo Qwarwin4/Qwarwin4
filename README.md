@@ -31,7 +31,7 @@
 ## 📊 Github Stats
 
 <p align="center">
-   <img src="./assets/stats.svg?v=1797533787128" width="720" alt="GitHub Stats" />
+   <img src="./assets/stats.svg?v=1797547328258" width="720" alt="GitHub Stats" />
 </p>
 
 ## 📬 Find me here
