@@ -15,7 +15,7 @@
 .rank-text{animation:rank-pulse 3s 2.5s ease-in-out infinite}
 .bar-reveal{width:0;animation:bar-grow 1.5s .7s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes fade-in{to{opacity:1}}
-@keyframes ring-fill{to{stroke-dasharray:63.6 289.0}}
+@keyframes ring-fill{to{stroke-dasharray:17.3 289.0}}
 @keyframes bar-grow{to{width:744px}}
 @keyframes rank-pulse{50%{opacity:.6}}
 @media(prefers-reduced-motion:reduce){.fade,.ring,.rank-text,.bar-reveal{animation:none;opacity:1}}
@@ -30,15 +30,15 @@
 <line x1="28" y1="152" x2="772" y2="152" class="divider"/>
 <g transform="translate(28 174)">
 <g class="fade" style="animation-delay:.4s"><text y="13" class="stat-label">Total Stars Earned:</text><text x="245" y="13" class="stat-value">10</text></g>
-<g class="fade" style="animation-delay:.52s" transform="translate(0 30)"><text y="13" class="stat-label">Total Commits (2026):</text><text x="245" y="13" class="stat-value">278</text></g>
+<g class="fade" style="animation-delay:.52s" transform="translate(0 30)"><text y="13" class="stat-label">Total Commits (2027):</text><text x="245" y="13" class="stat-value">0</text></g>
 <g class="fade" style="animation-delay:.64s" transform="translate(0 60)"><text y="13" class="stat-label">Total PRs:</text><text x="245" y="13" class="stat-value">2</text></g>
 <g class="fade" style="animation-delay:.76s" transform="translate(0 90)"><text y="13" class="stat-label">Total Issues:</text><text x="245" y="13" class="stat-value">0</text></g>
-<g class="fade" style="animation-delay:.88s" transform="translate(0 120)"><text y="13" class="stat-label">Contributed to (this year):</text><text x="245" y="13" class="stat-value">7</text></g>
+<g class="fade" style="animation-delay:.88s" transform="translate(0 120)"><text y="13" class="stat-label">Contributed to (this year):</text><text x="245" y="13" class="stat-value">0</text></g>
 <g transform="translate(560 68)">
 <circle r="46" stroke="#0f3809" stroke-width="7"/>
 <circle r="46" stroke="#24e500" stroke-width="7" class="ring" stroke-linecap="round" transform="rotate(-90)"/>
-<text y="5" text-anchor="middle" class="rank-text">C+</text>
-<text y="23" text-anchor="middle" class="score-text">22/100</text>
+<text y="5" text-anchor="middle" class="rank-text">C</text>
+<text y="23" text-anchor="middle" class="score-text">6/100</text>
 </g>
 </g>
 <line x1="28" y1="330" x2="772" y2="330" class="divider"/>
